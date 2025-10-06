@@ -1,0 +1,2 @@
+# EthioBet
+Virtual credits game 
